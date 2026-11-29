@@ -1,0 +1,17 @@
+OVERLORD real-photo wallpapers: image credits
+All three photographs are CC BY 4.0. Cover-cropped, darkened, with the OVERLORD gold overlays added.
+
+overlord-quattuor-coronati-*   Hubble Ultra Deep Field (heic0611b)
+                               Credit: NASA, ESA, and S. Beckwith (STScI) and the HUDF Team
+                               https://esahubble.org/images/heic0611b/
+
+overlord-the-eye-*             Cat's Eye Nebula, NGC 6543 (heic0414a), over the Hubble Ultra Deep Field
+                               Credit: ESA, NASA, HEIC and The Hubble Heritage Team (STScI/AURA);
+                               background NASA, ESA, and S. Beckwith (STScI) and the HUDF Team
+                               https://esahubble.org/images/heic0414a/
+
+overlord-tracing-board-*       Webb, Pillars of Creation, full view (weic2216b)
+                               Credit: NASA, ESA, CSA, STScI; J. DePasquale, A. Koekemoer, A. Pagan (STScI)
+                               https://esawebb.org/images/weic2216b/
+
+Note: the Cat's Eye source is only 1417 px, so it is enlarged about 2x in the 5K version.
