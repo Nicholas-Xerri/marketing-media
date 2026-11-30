@@ -1,0 +1,11 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:CIN;src:url(cinzel.woff2);font-weight:400 900}
+@font-face{font-family:JBM;src:url(jetbrains-mono.woff2)}
+html,body{margin:0;background:transparent;width:3840px;height:2160px;overflow:hidden}
+.l{position:absolute;right:150px;bottom:130px;text-align:right;color:rgba(212,175,105,.9);text-shadow:0 0 18px rgba(0,0,0,.8),0 0 4px rgba(0,0,0,.9)}
+.n{font-family:CIN;font-weight:500;font-size:150px;line-height:1;letter-spacing:6px}
+.h{font-family:CIN;font-weight:500;font-size:46px;letter-spacing:26px;margin-top:22px;margin-right:-26px}
+.rule{height:2px;background:linear-gradient(90deg,rgba(212,175,105,0),rgba(212,175,105,.8));margin:26px 0 0 auto;width:520px}
+.s{font-family:JBM;font-size:26px;letter-spacing:12px;color:rgba(212,175,105,.6);margin-top:20px;margin-right:-12px}
+</style></head><body><div class="l"><div class="n" id="n"></div><div class="h" id="h"></div><div class="rule"></div><div class="s">OVERLORD</div></div>
+<script>const p=new URLSearchParams(location.search);document.getElementById('n').textContent=p.get('n');document.getElementById('h').textContent=p.get('h');document.fonts.ready.then(()=>document.title='done');</script></body></html>
